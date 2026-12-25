@@ -5186,7 +5186,8 @@ function Library.CreateWindow(_: any, options: any): any
 				makeButton(form, {
 					Title = "Get a key",
 					Callback = function()
-						say(keyOptions.Link, "TextMuted")
+						setclipboard("https://argon.ggrime.xyz/key/argonhub")
+						say("Copied the link!", "TextMuted")
 					end,
 				}, { Position = px(20, 48), Size = UDim2.new(0.5, -24, 0, 34) })
 			end
